@@ -116794,5 +116794,11 @@
     "handle": "puti",
     "website": "https://puti.app",
     "description": "AI + web3 mental well-being platform for meditation and earning rewards."
+  },
+  {
+    "id": 19467,
+    "handle": "agent-qa",
+    "website": "https://github.com/vostride/agent-qa",
+    "description": "Source-available task-based QA harness and MCP server for web and mobile applications. The FSL-1.1-ALv2 release is not OSI open source and converts to Apache-2.0 after two years; configured model, browser, or device providers may charge separately."
   }
 ]
